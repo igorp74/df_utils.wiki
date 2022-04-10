@@ -21,3 +21,6 @@
     - a_password:   password
     ```
 
+## Example
+![screenshot_20220410-131902](https://user-images.githubusercontent.com/17882375/162615693-9441d3bb-6e45-436b-b138-af017f7d18b7.png)
+
